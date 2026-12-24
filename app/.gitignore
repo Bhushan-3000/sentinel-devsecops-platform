@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Terraform (for Day 4)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
